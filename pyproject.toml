@@ -1,0 +1,17 @@
+[project]
+name = "obsidian-mcp-server"
+version = "1.0.0"
+description = "MCP server that lets AI clients search your Obsidian vault"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+]
+
+[project.scripts]
+obsidian-mcp = "server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
